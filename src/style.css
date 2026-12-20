@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+  background: #fafafa;
+  color: #171717;
+  font-family: system-ui, sans-serif;
+}
+main {
+  max-width: 640px;
+  margin: 64px auto;
+  padding: 0 24px;
+}
+.kicker {
+  font-family: ui-monospace, monospace;
+  color: #6b6b6b;
+}
+h1 {
+  font-size: 40px;
+  letter-spacing: -1px;
+  margin: 0 0 24px;
+}
+#users {
+  list-style: none;
+  padding: 0;
+  border-top: 1px solid #e5e5e5;
+}
+#users li {
+  padding: 12px 0;
+  border-bottom: 1px solid #e5e5e5;
+  cursor: pointer;
+}
+#users li:hover {
+  color: #4f5bc4;
+}
+#detail {
+  margin-top: 24px;
+  padding: 16px 20px;
+  border-left: 2px solid #4f5bc4;
+  background: #eef0fb;
+}
