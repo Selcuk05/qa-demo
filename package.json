@@ -13,7 +13,8 @@
     "format:check": "prettier --check .",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "prepare": "husky"
+    "prepare": "husky",
+    "demo:baslat": "node scripts/demo-baslat.mjs"
   },
   "lint-staged": {
     "*.{js,ts}": [
